@@ -6,3 +6,4 @@ my name is Fazal
 
 i am learning  
 is paragraph
+commit push pull
